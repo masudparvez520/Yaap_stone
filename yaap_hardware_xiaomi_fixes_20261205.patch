@@ -1,0 +1,8 @@
+diff --git a/aidl/touch/Android.bp b/aidl/touch/Android.bp.disabled
+similarity index 100%
+rename from aidl/touch/Android.bp
+rename to aidl/touch/Android.bp.disabled
+diff --git a/packages/Euicc/Android.bp b/packages/Euicc/Android.bp.disabled
+similarity index 100%
+rename from packages/Euicc/Android.bp
+rename to packages/Euicc/Android.bp.disabled
